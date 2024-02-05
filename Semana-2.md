@@ -3,7 +3,7 @@
 
 ### Historias de Usuario
 
-| id | nombre  | resumen | detalla | revisa |
+| ID | Nombre  | Resumen | Detalla | Revisa |
 |----|---------|---------|---------|--------|
 | 1  | Artículo 1 | Resumen 1 | Detalle 1 | Revisa 1 |
 | 2  | Artículo 2 | Resumen 2 | Detalle 2 | Revisa 2 |
@@ -18,7 +18,7 @@
 
 - HU 1
 
-| elemento | descripcion |
+| Elemento | Descripción  |
 |----------|-------------|
 | Elemento 1 | Descripción 1 |
 | Elemento 2 | Descripción 2 |
