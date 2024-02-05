@@ -20,6 +20,27 @@
 | Crear Cuenta | Descripción 1 |
 | Criterios de Aceptación| Descripción 2 |
 
+### HU 2
+
+| Elemento | Descripción  |
+|----------|-------------|
+| Crear Cuenta | Descripción 1 |
+| Criterios de Aceptación| Descripción 2 |
+
+### HU 3
+
+| Elemento | Descripción  |
+|----------|-------------|
+| Crear Cuenta | Descripción 1 |
+| Criterios de Aceptación| Descripción 2 |
+
+### HU 4
+
+| Elemento | Descripción  |
+|----------|-------------|
+| Crear Cuenta | Descripción 1 |
+| Criterios de Aceptación| Descripción 2 |
+
 ### HU 1
 
 | Elemento | Descripción  |
