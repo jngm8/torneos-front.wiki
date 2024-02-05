@@ -26,3 +26,9 @@
 ### Detalle de Historias De Usuario
 
 - HU 1
+
+| elemento | descripcion |
+|----------|-------------|
+| Elemento 1 | Descripción 1 |
+| Elemento 2 | Descripción 2 |
+
