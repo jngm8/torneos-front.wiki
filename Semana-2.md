@@ -1,7 +1,4 @@
-
-## Semana 2
-
-### Historias de Usuario
+## Historias de Usuario
 
 | ID | Nombre  | Resumen | Detalla | Revisa |
 |----|---------|---------|---------|--------|
@@ -14,9 +11,30 @@
 | 7  | Agregar resultados | Como [perfil], [quiero] [para] | Detalle 7 | Revisa 7 |
 | 8  | Ver resultados | Como [perfil], [quiero] [para] | Detalle 8 | Revisa 8 |
 
-### Detalle de Historias De Usuario
+## Detalle de Historias De Usuario
 
-- HU 1
+### HU 1
+
+| Elemento | Descripción  |
+|----------|-------------|
+| Crear Cuenta | Descripción 1 |
+| Criterios de Aceptación| Descripción 2 |
+
+### HU 1
+
+| Elemento | Descripción  |
+|----------|-------------|
+| Crear Cuenta | Descripción 1 |
+| Criterios de Aceptación| Descripción 2 |
+
+### HU 1
+
+| Elemento | Descripción  |
+|----------|-------------|
+| Crear Cuenta | Descripción 1 |
+| Criterios de Aceptación| Descripción 2 |
+
+### HU 1
 
 | Elemento | Descripción  |
 |----------|-------------|
