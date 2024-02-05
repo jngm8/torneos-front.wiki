@@ -41,21 +41,28 @@
 | Crear Cuenta | Descripción 1 |
 | Criterios de Aceptación| Descripción 2 |
 
-### HU 1
+### HU 5
 
 | Elemento | Descripción  |
 |----------|-------------|
 | Crear Cuenta | Descripción 1 |
 | Criterios de Aceptación| Descripción 2 |
 
-### HU 1
+### HU 6
 
 | Elemento | Descripción  |
 |----------|-------------|
 | Crear Cuenta | Descripción 1 |
 | Criterios de Aceptación| Descripción 2 |
 
-### HU 1
+### HU 7
+
+| Elemento | Descripción  |
+|----------|-------------|
+| Crear Cuenta | Descripción 1 |
+| Criterios de Aceptación| Descripción 2 |
+
+### HU 8
 
 | Elemento | Descripción  |
 |----------|-------------|
