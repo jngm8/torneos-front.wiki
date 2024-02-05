@@ -1,6 +1,6 @@
 # Proyecto Web Base
 
-## Trabajos a entregar semanalmente 
+## Trabajos a entregar por semanas
 
 - [Semana 1](https://github.com/jngm8/torneos-front/wiki/Semana-1)
 
