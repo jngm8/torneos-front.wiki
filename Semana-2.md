@@ -17,21 +17,21 @@
 
 | Elemento | Descripción |
 |----------|-------------|
-| Crear Cuenta | Descripción 1 |
-| Criterios de Aceptación| Descripción 2 |
+| Crear Cuenta | El usuario deportista puede crear una cuenta en la plataforma y así poder registrarse a los torneos que se publican |
+| Criterios de Aceptación| El usuario ingresa un correo y crea una contraseña y queda registrado en la base de datos para poder iniciar sesión |
 
 ### HU 2
 
 | Elemento | Descripción |
 |----------|-------------|
-| Iniciar Sesión | Descripción 1 |
-| Criterios de Aceptación| Descripción 2 |
+| Iniciar Sesión | El usuario deportista puede iniciar sesión con sus credenciales y acceder a su cuenta con todas las oportunidades que se ofrecen en la plataforma |
+| Criterios de Aceptación| El usuario ingresa su correo y contraseña ingresando a la plataforma inmediatamente si las credenciales son correctas |
 
 ### HU 3
 
 | Elemento | Descripción |
 |----------|-------------|
-| Crear torneo | Descripción 1 |
+| Crear torneo | El administrador |
 | Criterios de Aceptación| Descripción 2 |
 
 ### HU 4
