@@ -22,49 +22,49 @@
 
 ### HU 2
 
-| Elemento | Descripción  |
+| Elemento | Descripción |
 |----------|-------------|
-| Crear Cuenta | Descripción 1 |
+| Iniciar Sesión | Descripción 1 |
 | Criterios de Aceptación| Descripción 2 |
 
 ### HU 3
 
-| Elemento | Descripción  |
+| Elemento | Descripción |
 |----------|-------------|
-| Crear Cuenta | Descripción 1 |
+| Crear torneo | Descripción 1 |
 | Criterios de Aceptación| Descripción 2 |
 
 ### HU 4
 
-| Elemento | Descripción  |
+| Elemento | Descripción |
 |----------|-------------|
-| Crear Cuenta | Descripción 1 |
+| Ver torneos disponibles | Descripción 1 |
 | Criterios de Aceptación| Descripción 2 |
 
 ### HU 5
 
-| Elemento | Descripción  |
+| Elemento | Descripción |
 |----------|-------------|
-| Crear Cuenta | Descripción 1 |
+| Filtrar torneos | Descripción 1 |
 | Criterios de Aceptación| Descripción 2 |
 
 ### HU 6
 
-| Elemento | Descripción  |
+| Elemento | Descripción |
 |----------|-------------|
-| Crear Cuenta | Descripción 1 |
+| Inscribirse a torneo | Descripción 1 |
 | Criterios de Aceptación| Descripción 2 |
 
 ### HU 7
 
-| Elemento | Descripción  |
+| Elemento | Descripción |
 |----------|-------------|
-| Crear Cuenta | Descripción 1 |
+| Crear Fixture | Descripción 1 |
 | Criterios de Aceptación| Descripción 2 |
 
 ### HU 8
 
-| Elemento | Descripción  |
+| Elemento | Descripción |
 |----------|-------------|
-| Crear Cuenta | Descripción 1 |
+| Ver resultados | Descripción 1 |
 | Criterios de Aceptación| Descripción 2 |
