@@ -31,40 +31,40 @@
 
 | Elemento | Descripción |
 |----------|-------------|
-| Crear torneo | El administrador crea un torneo con especificaciones como el nombre, premio, categoría y lo publica a los usuarios deportistas |
-| Criterios de Aceptación| Descripción 2 |
+| Crear torneo | El administrador crea un torneo y lo publica |
+| Criterios de Aceptación| El administrador puede crear diversos torneos con diferentes especificaciones como el nombre, premio, categoría y lo publica a los usuarios deportistas para publicarlo al instante |
 
 ### HU 4
 
 | Elemento | Descripción |
 |----------|-------------|
-| Ver torneos disponibles | Descripción 1 |
-| Criterios de Aceptación| Descripción 2 |
+| Ver torneos disponibles | El usuario deportista puede ver todos los torneos disponibles con sus especificaciones |
+| Criterios de Aceptación| El usuario deportista al ver los torneos, puede ver el detalle de la fecha, premio, categoría para ver e inscribirse |
 
 ### HU 5
 
 | Elemento | Descripción |
 |----------|-------------|
-| Filtrar torneos | Descripción 1 |
-| Criterios de Aceptación| Descripción 2 |
+| Filtrar torneos | El usuario deportista tiene la opción de filtrar a que tipo de torneos se quiere inscribir |
+| Criterios de Aceptación| El usuario deportista filtra la búsqueda de torneos ya sea por deporte, categorías, premio, ubicación |
 
 ### HU 6
 
 | Elemento | Descripción |
 |----------|-------------|
-| Inscribirse a torneo | Descripción 1 |
-| Criterios de Aceptación| Descripción 2 |
+| Inscribirse a torneo | El usuario deportista se inscribe al torneo llenando los datos requeridos |
+| Criterios de Aceptación| El usuario deportista agrega al equipo y/o su nombre, selecciona la categoría y procede a pagar la inscripción |
 
 ### HU 7
 
 | Elemento | Descripción |
 |----------|-------------|
-| Crear Fixture | Descripción 1 |
-| Criterios de Aceptación| Descripción 2 |
+| Crear Fixture | El administrador organiza las fechas y enfrentamientos del torneo |
+| Criterios de Aceptación| El administrador organiza por grupos los enfrentamientos y decide fechas a jugarse esos enfrentamientos |
 
 ### HU 8
 
 | Elemento | Descripción |
 |----------|-------------|
-| Ver resultados | Descripción 1 |
+| Ver resultados | El administrador |
 | Criterios de Aceptación| Descripción 2 |
