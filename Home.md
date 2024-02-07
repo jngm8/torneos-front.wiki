@@ -6,4 +6,6 @@
 
 - [Semana 2](https://github.com/jngm8/torneos-front/wiki/Semana-2)
 
+- [Semana 3](https://github.com/jngm8/torneos-front/wiki/Semana-3)
+
 
