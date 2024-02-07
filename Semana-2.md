@@ -18,53 +18,85 @@
 | Elemento | Descripción |
 |----------|-------------|
 | Crear Cuenta | El usuario deportista puede crear una cuenta en la plataforma y así poder registrarse a los torneos que se publican |
-| Criterios de Aceptación| El usuario ingresa un correo y crea una contraseña y queda registrado en la base de datos para poder iniciar sesión |
+| Criterios de Aceptación| Específico: Permitir a los usuarios deportistas crear cuentas para acceder a perfiles exclusivos.
+Medible: Los usuarios deben poder completar el proceso de creación de cuenta sin dificultades.
+Alcanzable: El proceso de creación de cuenta debe ser intuitivo y accesible desde la plataforma.
+Relevante: La creación de cuenta es fundamental para acceder a funciones adicionales de la plataforma, como inscribirse en torneos.
+Temporal: La cuenta debe crearse en un tiempo razonable, por ejemplo, dentro de unos minutos. |
 
 ### HU 2
 
 | Elemento | Descripción |
 |----------|-------------|
 | Iniciar Sesión | El usuario deportista puede iniciar sesión con sus credenciales y acceder a su cuenta con todas las oportunidades que se ofrecen en la plataforma |
-| Criterios de Aceptación| El usuario ingresa su correo y contraseña ingresando a la plataforma inmediatamente si las credenciales son correctas |
+| Criterios de Aceptación| Específico: Permitir a los usuarios deportistas iniciar sesión en la plataforma.
+Medible: Los usuarios deben poder iniciar sesión con éxito utilizando sus credenciales.
+Alcanzable: La función de inicio de sesión debe estar correctamente implementada y funcional.
+Relevante: Iniciar sesión es esencial para acceder a información personalizada y estar al tanto de nuevos torneos.
+Temporal: El proceso de inicio de sesión debe completarse en segundos.|
 
 ### HU 3
 
 | Elemento | Descripción |
 |----------|-------------|
 | Crear torneo | El administrador crea un torneo y lo publica |
-| Criterios de Aceptación| El administrador puede crear diversos torneos con diferentes especificaciones como el nombre, premio, categoría y lo publica a los usuarios deportistas para publicarlo al instante |
+| Criterios de Aceptación| Específico: Permitir a los organizadores crear torneos con información detallada.
+Medible: Los organizadores deben poder agregar detalles como fechas, ubicaciones, reglas, etc.
+Alcanzable: La plataforma debe proporcionar una interfaz clara y fácil de usar para crear torneos.
+Relevante: Los organizadores necesitan esta función para ofrecer una experiencia completa a los participantes.
+Temporal: Los torneos deben crearse sin retrasos significativos.|
 
 ### HU 4
 
 | Elemento | Descripción |
 |----------|-------------|
 | Ver torneos disponibles | El usuario deportista puede ver todos los torneos disponibles con sus especificaciones |
-| Criterios de Aceptación| El usuario deportista al ver los torneos, puede ver el detalle de la fecha, premio, categoría para ver e inscribirse |
+| Criterios de Aceptación| Específico: Mostrar una lista completa de todos los torneos disponibles.
+Medible: Los usuarios deben poder acceder y explorar todos los torneos fácilmente.
+Alcanzable: La plataforma debe cargar y mostrar la información de los torneos sin problemas.
+Relevante: Los usuarios necesitan esta función para tomar decisiones informadas sobre en qué torneos participar.
+Temporal: La lista de torneos debe actualizarse en tiempo real. |
 
 ### HU 5
 
 | Elemento | Descripción |
 |----------|-------------|
 | Filtrar torneos | El usuario deportista tiene la opción de filtrar a que tipo de torneos se quiere inscribir |
-| Criterios de Aceptación| El usuario deportista filtra la búsqueda de torneos ya sea por deporte, categorías, premio, ubicación |
+| Criterios de Aceptación| Específico: Proporcionar opciones de filtrado para que los usuarios puedan personalizar su búsqueda de torneos.
+Medible: Los usuarios deben poder aplicar filtros según sus preferencias específicas.
+Alcanzable: La plataforma debe admitir la funcionalidad de filtrado y mostrar resultados relevantes.
+Relevante: El filtrado ayuda a los usuarios a encontrar torneos que se ajusten a sus intereses y habilidades.
+Temporal: Los resultados filtrados deben mostrarse instantáneamente.|
 
 ### HU 6
 
 | Elemento | Descripción |
 |----------|-------------|
 | Inscribirse a torneo | El usuario deportista se inscribe al torneo llenando los datos requeridos |
-| Criterios de Aceptación| El usuario deportista agrega al equipo y/o su nombre, selecciona la categoría y procede a pagar la inscripción |
+| Criterios de Aceptación| Específico: Permitir a los usuarios inscribirse en los torneos de su elección.
+Medible: Los usuarios deben poder completar el proceso de inscripción sin problemas.
+Alcanzable: La plataforma debe proporcionar un flujo claro y sencillo para la inscripción.
+Relevante: La inscripción es fundamental para que los usuarios participen en los torneos.
+Temporal: El proceso de inscripción debe ser rápido y eficiente. |
 
 ### HU 7
 
 | Elemento | Descripción |
 |----------|-------------|
 | Crear Fixture | El administrador organiza las fechas y enfrentamientos del torneo |
-| Criterios de Aceptación| El administrador organiza por grupos los enfrentamientos y decide fechas a jugarse esos enfrentamientos |
+| Criterios de Aceptación| Específico: Permitir a los organizadores crear un calendario detallado de partidos para el torneo.
+Medible: Los organizadores deben poder establecer fechas, horas y ubicaciones para cada partido.
+Alcanzable: La plataforma debe proporcionar herramientas que faciliten la creación y gestión del fixture.
+Relevante: Un fixture bien organizado mejora la experiencia tanto de organizadores como de participantes.
+Temporal: El fixture debe estar listo antes de que comience el torneo. |
 
 ### HU 8
 
 | Elemento | Descripción |
 |----------|-------------|
-| Ver resultados | El administrador |
-| Criterios de Aceptación| Descripción 2 |
+| Ver resultados | El usuario deportista tiene acceso a los resultados del torneo donde esta inscrito |
+| Criterios de Aceptación| Específico: Permitir a los usuarios ver los resultados de los partidos en los que participan sus equipos.
+Medible: Los usuarios deben poder acceder a los resultados actualizados en tiempo real.
+Alcanzable: La plataforma debe mostrar los resultados de manera clara y accesible.
+Relevante: Acceder a los resultados ayuda a los usuarios a seguir el progreso de sus equipos y rivales.
+Temporal: Los resultados deben estar disponibles tan pronto como finalicen los partidos. |
