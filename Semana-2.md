@@ -31,7 +31,7 @@
 
 | Elemento | Descripción |
 |----------|-------------|
-| Crear torneo | El administrador |
+| Crear torneo | El administrador crea un torneo con especificaciones como el nombre, premio, categoría y lo publica a los usuarios deportistas |
 | Criterios de Aceptación| Descripción 2 |
 
 ### HU 4
