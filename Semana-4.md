@@ -1,3 +1,8 @@
+## Página principal consolidado
+
+![image](https://github.com/jngm8/torneos-front/assets/68575075/1b48b949-c063-4805-afcc-dc02e88dbd30)
+
+
 ### HU 1
 
 | Elemento | Descripción |
