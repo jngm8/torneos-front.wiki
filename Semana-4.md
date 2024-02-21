@@ -56,6 +56,6 @@
 
 | Elemento | Descripción |
 |----------|-------------|
-| Ver resultados | Como usuario deportista, quiero acceder a ver los resultados de mi equipo y de los rivales para estar <br> informado y al tanto del torneo donde compito |
+| Ver resultados | Como usuario deportista, quiero acceder a ver los resultados de mi equipo y de los rivales para estar informado y al tanto del torneo donde compito |
 | Criterios de Aceptación| - Dado un usuario deportista que quiere ver los resultados del torneo cuando ingreso al detalle del mismo <br> entonces vere el desempeño tanto de mi equipo como de mis rivales <br>- **Específico:** Permitir a los usuarios ver los resultados de los partidos en los que participan sus equipos.<br>- **Medible:** Los usuarios deben poder acceder a los resultados actualizados en tiempo real.<br>- **Alcanzable:** La plataforma debe mostrar los resultados de manera clara y accesible.<br>- **Relevante:** Acceder a los resultados ayuda a los usuarios a seguir el progreso de sus equipos y rivales.<br>- **Temporal:** Los resultados deben estar disponibles tan pronto como finalicen los partidos. |
 | Mockup | ![image](https://github.com/jngm8/torneos-front/assets/68575075/d4d927d0-4d0a-4be0-bbbf-a3b565f24914)|
