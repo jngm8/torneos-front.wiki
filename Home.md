@@ -8,4 +8,6 @@
 
 - [Semana 3](https://github.com/jngm8/torneos-front/wiki/Semana-3)
 
+- [Semana 4](https://github.com/jngm8/torneos-front/wiki/Semana-4)
+
 
