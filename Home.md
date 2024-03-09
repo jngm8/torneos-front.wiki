@@ -16,7 +16,7 @@
 
 ### Back
 
-
+- [Semana 8](https://github.com/jngm8/torneos-front/wiki/Semana-8)
 
 ## Enlaces de ayuda
 
