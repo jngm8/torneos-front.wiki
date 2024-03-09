@@ -28,7 +28,7 @@
 
 ## Enlaces de ayuda
 
-- [Persona 1](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G1mJFeMFV0nl9BSKNLy1vt7oCGiQ6DGyOD)
+- [Persona 1](https://rb.gy/flk9me)
 
 - [Persona 2](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&layers=1&nav=1#G1kRnrbacuQkGdfXpuI7nHypOFkV5YQgZk)
 
