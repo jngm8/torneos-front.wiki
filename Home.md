@@ -24,7 +24,7 @@
 
 - [Semana 11](https://github.com/jngm8/torneos-front/wiki/Semana-11)
 
-- 
+- [Semana 12](https://github.com/jngm8/torneos-front/wiki/Semana-12)
 
 ## Enlaces de ayuda
 
