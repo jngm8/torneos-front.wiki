@@ -26,6 +26,10 @@
 
 - [Semana 12](https://github.com/jngm8/torneos-front/wiki/Semana-12)
 
+### Extra deliverables 
+
+[Links to help define idea and business](https://github.com/jngm8/torneos-front/wiki/Business-and-Entrepeneurship)
+
 
 
 
