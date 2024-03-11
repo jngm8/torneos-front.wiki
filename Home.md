@@ -16,12 +16,6 @@
 
 ### Back
 
-- [Semana 8](https://github.com/jngm8/torneos-front/wiki/Semana-8)
-
-- [Semana 9](https://github.com/jngm8/torneos-front/wiki/Semana-9)
-
-- [Semana 10](https://github.com/jngm8/torneos-front/wiki/Semana-10)
-
 - [Semana 11](https://github.com/jngm8/torneos-front/wiki/Semana-11)
 
 - [Semana 12](https://github.com/jngm8/torneos-front/wiki/Semana-12)
