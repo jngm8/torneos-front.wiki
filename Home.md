@@ -4,15 +4,15 @@
 
 ### Front
 
-- [Semana 1](https://github.com/jngm8/torneos-front/wiki/Semana-1)
+- [Semana 1](https://github.com/jngm8/torneos-front/wiki/Semana-01)
 
-- [Semana 2](https://github.com/jngm8/torneos-front/wiki/Semana-2)
+- [Semana 2](https://github.com/jngm8/torneos-front/wiki/Semana-02)
 
-- [Semana 3](https://github.com/jngm8/torneos-front/wiki/Semana-3)
+- [Semana 3](https://github.com/jngm8/torneos-front/wiki/Semana-03)
 
-- [Semana 4](https://github.com/jngm8/torneos-front/wiki/Semana-4)
+- [Semana 4](https://github.com/jngm8/torneos-front/wiki/Semana-04)
 
-- [Semana 5](https://github.com/jngm8/torneos-front/wiki/Semana-5)
+- [Semana 5](https://github.com/jngm8/torneos-front/wiki/Semana-05)
 
 ### Back
 
