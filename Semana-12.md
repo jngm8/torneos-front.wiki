@@ -14,5 +14,5 @@ Semana 12
 | RoleEntity| Representa los roles disponibles dentro de la plataforma para los organizadores (OrganizerEntity) | Estos roles tiene una relación con los organizadores (OrganizerEntity) de @ManyToMany pues los organizadores dependiendo de las funcionalidades otorgadas que tengan pueden tener uno o varios roles y estos roles a su vez pueden tener pueden pertenecer o ser usados por varios organizadores
 
 
-
+* Tabla con la asignación de asociaciones para cada integrante
 
