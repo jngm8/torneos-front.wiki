@@ -2,7 +2,7 @@ Semana 12
 
 ### Modelo Conceptual
 
-![image](https://github.com/jngm8/torneos-front/assets/68575075/257c7e03-0031-4209-8621-cb43e0fcede8)
+![image](https://github.com/jngm8/torneos-front/assets/68575075/197859ea-f493-495f-8ecd-6cbd848c8472)
 
 ### Glosario
 
