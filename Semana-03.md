@@ -42,16 +42,16 @@
 | Pequeña         | Sí - La implementación de la visualización de torneos disponibles debería ser manejable en términos de esfuerzo.         |
 | Testeable       | Sí - Se pueden definir criterios claros para probar si la funcionalidad de visualización de torneos funciona correctamente.                           |
 
-## Revisión HU5 - Filtrar torneos
+## Revisión HU5 - Ver detalle del torneo
 
 | Criterio        | Revisión                                                                                                             |
 |-----------------|----------------------------------------------------------------------------------------------------------------------|
-| Independiente   | Sí - La historia puede ser implementada y entregada de forma independiente, pues si bien está relacionada con la visualización de torneos, la HU de filtrar se puede realizar asumiendo que ya puede haber un componente que renderiza los torneos.                                               |
-| Negociable      | Sí - Los detalles exactos de cómo se implementa la funcionalidad pueden ser negociados entre el equipo y el cliente.                      |
-| Valiosa         | Sí - Agrega valor al permitir que los usuarios filtren los torneos según sus preferencias deportivas y competitivas.            |
-| Estimable       | Sí - El equipo puede estimar el esfuerzo necesario para implementar la funcionalidad de filtrado de torneos.                                      |
-| Pequeña         | No - La implementación del filtrado de torneos puede requerir un esfuerzo significativo dada su complejidad y variedad de preferencias.         |
-| Testeable       | Sí - Se pueden definir criterios claros para probar si la funcionalidad de filtrado de torneos funciona correctamente.                           |
+| Independiente   |                                              |
+| Negociable      |                     |
+| Valiosa         |            |
+| Estimable       |                                   |
+| Pequeña         |         |
+| Testeable       |                        |
 
 ## Revisión HU6 - Inscribirse a torneos
 
@@ -64,27 +64,27 @@
 | Pequeña         | No - La implementación de la funcionalidad de inscripción a torneos puede llegar a complicarse al tener que usar API externas a la hora del pago y en consecuencia en términos de esfuerzo.   |
 | Testeable       | Sí - Se pueden definir criterios claros para probar si la funcionalidad de inscripción a torneos funciona correctamente |
 
-## Revisión HU7 - Crear fixture
+## Revisión HU7 - Ver torneos creados
 
 | Criterio        | Revisión                                                                                                             |
 |-----------------|----------------------------------------------------------------------------------------------------------------------|
-| Independiente   | Sí - La historia puede ser implementada y entregada de forma independiente. Como tal la implementación no depende de ninguna HU. Si depende de información que otras HU proporcionan, pero su implementación es independiente                                      |
-| Negociable      | Sí - Los detalles pueden ser negociados entre el equipo y el cliente. |
-| Valiosa         | Sí - Agrega valor al permitir que los organizadores diseñen un fixture personalizado para sus torneos y no se restrinjan a cierto tipo de torneo                |
-| Estimable       | Sí - El equipo puede estimar el esfuerzo necesario para implementar la funcionalidad de diseño de fixture.           |
-| Pequeña         | No - La implementación del diseño de fixture puede requerir un esfuerzo significativo debido a su complejidad en terminos de información requerida como equipos, grupos y demás      |
-| Testeable       | Sí - Se pueden definir criterios claros para probar si la funcionalidad de diseño de fixture funciona correctamente. |
+| Independiente   |                                   |
+| Negociable      |    |
+| Valiosa         |               |
+| Estimable       |         |
+| Pequeña         |    |
+| Testeable       |  |
 
-## Revisión HU8 - Ver resultados
+## Revisión HU8 - El usuario ve sus torneos
 
 | Criterio        | Revisión                                                                                                             |
 |-----------------|----------------------------------------------------------------------------------------------------------------------|
-| Independiente   | Sí - La historia puede ser implementada y entregada de forma independiente. La HU en si no depende de otra pues, aunque si necesite consumir información de un backend, la renderización es independiente a la realización del mismo                                           |
-| Negociable      | Sí - Los detalles exactos de cómo se implementa la funcionalidad pueden ser negociados entre el equipo y el cliente. |
-| Valiosa         | Sí - Agrega valor al permitir que los usuarios accedan a los resultados de sus equipos y rivales para seguir el torneo.|
-| Estimable       | Sí - El equipo puede estimar el esfuerzo necesario para implementar la funcionalidad de acceso a resultados.          |
-| Pequeña         | No - La implementación del acceso a resultados puede requerir un esfuerzo considerable, especialmente si implica integración con sistemas externos como el backend y su consumo. |
-| Testeable       | Sí - Se pueden definir criterios claros para probar si la funcionalidad de acceso a resultados funciona correctamente. |
+| Independiente   |                                  |
+| Negociable      | |
+| Valiosa         | |
+| Estimable       |         |
+| Pequeña         |  |
+| Testeable       | |
 
 
 
