@@ -1,6 +1,10 @@
 ## Página principal consolidado
 
-![image](https://github.com/jngm8/torneos-front/assets/68575075/1b48b949-c063-4805-afcc-dc02e88dbd30)
+| Dispositivo | Descripción                                                                                      |
+|-------------|--------------------------------------------------------------------------------------------------|
+| ***Desktop***     | ![image](https://github.com/jngm8/torneos-front/assets/68575075/1b48b949-c063-4805-afcc-dc02e88dbd30)      |
+| ***Tablet***     | Dispositivos como iPads o tabletas con tamaños de pantalla medianos, generalmente entre 7" y 12".|
+| ***Celular***     | Teléfonos inteligentes con pantallas pequeñas, típicamente menores de 7".                         |
 
 
 ### HU 1
