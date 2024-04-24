@@ -2,9 +2,9 @@
 
 | Dispositivo | Descripción                                                                                      |
 |-------------|--------------------------------------------------------------------------------------------------|
-| ***Desktop***     | ![image](https://github.com/jngm8/torneos-front/assets/68575075/1b48b949-c063-4805-afcc-dc02e88dbd30)      |
-| ***Tablet***     | Dispositivos como iPads o tabletas con tamaños de pantalla medianos, generalmente entre 7" y 12".|
-| ***Celular***     | Teléfonos inteligentes con pantallas pequeñas, típicamente menores de 7".                         |
+| ***Desktop***     |![image](https://github.com/jngm8/torneos-front/assets/68575075/7f3c71f6-a7d6-47b5-b303-962a204ebce9) |
+| ***Tablet***     | ![image](https://github.com/jngm8/torneos-front/assets/68575075/bd1a33a8-3724-442f-bc18-f4ab36b09f1f)|
+| ***Celular***     | ![image](https://github.com/jngm8/torneos-front/assets/68575075/53d9987c-5e3c-4d0c-8194-77f194ffac6d)                        |
 
 
 ### HU 1
@@ -12,7 +12,7 @@
 | Elemento | Descripción |
 |----------|-------------|
 | Crear Cuenta | Como usuario deportista, quiero crear una cuenta para tener un perfil exclusivo y poder inscribirme a torneos |
-| Criterios de Aceptación| - Dado un usuario que quiere registrarse en nuestro sistema, cuando ingresa su nombre de usuario <br> y contraseña, entonces el sistema puede guardar los datos exitosamente del usuario en la base de datos<br>- **Específico:** Permitir a los usuarios deportistas crear cuentas para acceder a perfiles exclusivos.<br>- **Medible:** Los usuarios deben poder completar el proceso de creación de cuenta sin dificultades.<br>- **Alcanzable:** El proceso de creación de cuenta debe ser intuitivo y accesible desde la plataforma.<br>- **Relevante:** La creación de cuenta es fundamental para acceder a funciones adicionales de la plataforma, <br> como inscribirse en torneos.<br>- **Temporal:** La cuenta debe crearse en un tiempo razonable, por ejemplo, dentro de unos minutos. |
+| Criterios de Aceptación| **1.** Al entrar al registro, el usuario debe poder ver donde ingresar su nombre de usuario y contraseña. <br> **2.** Debe mostrarse un mensaje de registro exitoso al terminar de ingresar los datos <br> **3.** Al registrarse, el usuario debe recibir orientación clara sobre los requisitos de la contraseña, como longitud mínima, inclusión de caracteres especiales, números etc <br> **4.** Al ingresar la contraseña, hay que validarla nuevamente para que el usuario este seguro de su contraseña ingresada <br> **5.** En caso de que el nombre de usuario ya exista, indicarle al usuario de su existencia para que ingrese otro nombre de usuario |
 | Mockup |![image](https://github.com/jngm8/torneos-front/assets/68575075/16616734-ff22-4b7a-b920-0e0f14b6fd06)|
 
 ### HU 2
@@ -20,7 +20,7 @@
 | Elemento | Descripción |
 |----------|-------------|
 | Iniciar Sesión | Como usuario deportista, quiero iniciar sesión en la plataforma para tener acceso y estar pendiente a nuevos torneos |
-| Criterios de Aceptación | - Dado un usuario que quiere ingresar en nuestro sistema, cuando ingresa su nombre de usuario y contraseña <br> y estos son correctos, entonces el usuario puede ingresar exitosamente al home.<br>- **Específico:** Permitir a los usuarios deportistas iniciar sesión en la plataforma <br>- **Medible:** Los usuarios deben poder iniciar sesión con éxito utilizando sus credenciales.<br>- **Alcanzable:** La función de inicio de sesión debe estar correctamente implementada y funcional.<br>- **Relevante:** Iniciar sesión es esencial para acceder a información personalizada y estar al tanto de nuevos torneos.<br>- **Temporal:** El proceso de inicio de sesión debe completarse en segundos.|
+| Criterios de Aceptación |  **1.** Al acceder a la plataforma, el usuario debe poder ver un botón o enlace claramente identificable para iniciar sesión <br> **2.** El proceso de inicio de sesión debe ser compatible con diferentes dispositivos y tamaños de pantalla para garantizar una experiencia consistente y amigable, independientemente del dispositivo que el usuario esté utilizando <br> **3.** En caso de que el usuario ingrese credenciales incorrectas, debe mostrarse un mensaje de error claro indicando el problema y proporcionando orientación sobre cómo corregirlo<br> **4.** La plataforma debe permitir al usuario mostrar u ocultar su contraseña mientras la escribe, para facilitar la entrada correcta de la misma <br> **5.** Una vez que el usuario ha ingresado sus credenciales correctamente, debe ser redirigido a una página principal o un panel de control donde pueda acceder fácilmente a los próximos torneos y eventos|
 | Mockup | ![image](https://github.com/jngm8/torneos-front/assets/68575075/83ac2c96-ed49-4bb5-aa81-bca3b93ee378)|
 
 ### HU 3
@@ -28,43 +28,27 @@
 | Elemento | Descripción |
 |----------|-------------|
 | Crear torneo | Como organizador, quiero crear torneos personalizados para ofrecer a mis clientes toda la información sobre el mismo |
-| Criterios de Aceptación| Dado un administrador de torneos que quiere personalizar y publicar un torneo cuando ingresa los datos <br>  y las fechas del mismo <br> entonces este se verá reflejado en las búsquedas de los deportistas<br>- **Específico:** Permitir a los organizadores crear torneos con información detallada <br>- **Medible:** Los organizadores deben poder agregar detalles como fechas, ubicaciones, reglas, etc.<br>- **Alcanzable:** La plataforma debe proporcionar una interfaz clara y fácil de usar para crear torneos.<br>- **Relevante:** Los organizadores necesitan esta función para ofrecer una experiencia completa a los participantes.<br>- **Temporal:** Los torneos deben crearse sin retrasos significativos.|
+| Criterios de Aceptación| **1.** Al acceder como organizador a la plataforma, debe haber una opción claramente identificable para crear un nuevo torneo <br> **2.** Durante la creación del torneo, el organizador debe poder ingresar información básica como el nombre del torneo, la fecha de inicio, la ubicación y una breve descripción <br> **3.** Debe haber un campo para agregar imágenes relacionados con el torneo para agregar un toque visual personalizado <br> **4.** Después de crear el torneo, el organizador debe recibir confirmación visual de que la información se ha guardado correctamente y que el torneo está ahora disponible para los deportistas <br> **5.** Los deportistas deben poder encontrar fácilmente el torneo recién creado en la plataforma y acceder a toda la información relevante, incluyendo las fechas, ubicación, reglas y cómo registrarse|
 |Mockup | ![image](https://github.com/jngm8/torneos-front/assets/68575075/3c82bb87-9e0e-4ef3-8cf7-aaf089d57844)|
 ### HU 4
 
 | Elemento | Descripción |
 |----------|-------------|
 | Ver torneos disponibles | Como usuario deportista, quiero ver los todos torneos disponibles para ver cuál es la mejor opción para inscribirme |
-| Criterios de Aceptación| - Dado un usuario deportista que tiene interés en inscribirse a torneos cuando ingresa a la página de torneos disponibles <br> entonces podrá ver la mejor opción e inscribirse a este <br>- **Específico:** Mostrar una lista completa de todos los torneos disponibles.<br>- **Medible:** Los usuarios deben poder acceder y explorar todos los torneos fácilmente.<br>- **Alcanzable:** La plataforma debe cargar y mostrar la información de los torneos sin problemas.<br>- **Relevante:** Los usuarios necesitan esta función para tomar decisiones informadas sobre en qué torneos participar.<br>- **Temporal:** La lista de torneos debe actualizarse en tiempo real. |
+| Criterios de Aceptación|  **1.** Al acceder a la plataforma como usuario deportista, debe haber una sección claramente identificable o un botón para ver todos los torneos disponibles <br> **2.** Al ingresar a la sección de torneos disponibles, el usuario debe poder ver una lista completa de todos los torneos registrados en la plataforma <br> **3.** Para cada torneo listado, debe mostrarse información relevante como el nombre del torneo, la fecha de inicio, la ubicación <br> **4.** Cada torneo listado debe incluir un enlace o botón claro que permita al usuario obtener más detalles sobre el torneo, como las reglas, premios etc <br> **5.** Debe verse una imagen relacionada al torneo para generar mayor tracción y resaltar el torneo |
 | Mockup | ![image](https://github.com/jngm8/torneos-front/assets/68575075/3e5749b5-c44a-4e25-a8a4-dad158597354)|
 
 ### HU 5
 
 | Elemento | Descripción |
 |----------|-------------|
-| Filtrar torneos | Como usuario deportista, quiero filtrar la búsqueda de los torneos para acceder fácilmente a mis preferencias <br>  deportivas y competitivas |
-| Criterios de Aceptación| - Dado que el usuario deportista quiere especificar sus búsquedas cuando filtra por sus criterios más importantes <br>  entonces apreceran los torneos que cumplen los filtros puestos por el usuario <br>- **Específico:** Proporcionar opciones de filtrado para que los usuarios puedan personalizar su búsqueda de torneos.<br>- **Medible:** Los usuarios deben poder aplicar filtros según sus preferencias específicas. <br>- **Alcanzable:** La plataforma debe admitir la funcionalidad de filtrado y mostrar resultados relevantes. <br>- **Relevante: ** El filtrado ayuda a los usuarios a encontrar torneos que se ajusten a sus intereses y habilidades. <br>- **Temporal:** Los resultados filtrados deben mostrarse instantáneamente.|
+| Ver detalle del torneo | Como usuario deportista, quiero ver el detalle de los torneos para ver las especificaciones y analizar mis preferencias competitivas|
+| Criterios de Aceptación| **1.** Al acceder a la plataforma como usuario deportista, debe haber una opción claramente identificable para ver los detalles de un torneo específico <br> **2.** Al seleccionar un torneo específico, el usuario debe poder ver toda la información detallada relacionada con ese torneo. <br> **3.** La información detallada del torneo debe incluir aspectos como el nombre del torneo, la fecha de inicio y finalización, la ubicación exacta (si aplica), el formato de juego (individual, por equipos, etc.), y cualquier regla o requisito específico del torneo <br> **4.** Debe haber una sección de participantes confirmados o equipos inscritos, donde el usuario pueda ver quiénes ya están registrados para participar en el torneo <br> **5.** Se debe proporcionar información sobre los premios o reconocimientos que se ofrecen en el torneo, incluyendo premios en efectivo, trofeos, medallas, etc |
 | Mockup| ![image](https://github.com/jngm8/torneos-front/assets/68575075/2c26174c-59f5-4028-bc47-6deb98314ed0)|
 ### HU 6
 
 | Elemento | Descripción |
 |----------|-------------|
 | Inscribirse a torneo | Como usuario deportista, quiero inscribirme a torneos para participar y competir con otros deportistas |
-| Criterios de Aceptación|- Dado un usuario deportista que desea inscribirse a un torneo cuando llene los datos correspondientes <br> a este entonces sera incluido como participante del torneo y tendrá acceso a toda la información del torneo  <br>- **Específico:** Permitir a los usuarios inscribirse en los torneos de su elección.<br>- **Medible:** Los usuarios deben poder completar el proceso de inscripción sin problemas.<br>- **Alcanzable:** La plataforma debe proporcionar un flujo claro y sencillo para la inscripción.<br>- **Relevante:** La inscripción es fundamental para que los usuarios participen en los torneos.<br>- **Temporal:** El proceso de inscripción debe ser rápido y eficiente. |
+| Criterios de Aceptación| **1.** Para cada torneo listado, debe haber un botón o enlace claro que indique "Inscribirse" o una acción similar <br> **2.** Después de hacer clic en el botón de inscripción, el usuario debe ser dirigido a una página o formulario donde pueda completar su registro para el torneo <br> **3.** Al acceder a la plataforma como usuario deportista, debe haber una opción claramente identificable para inscribirse en un torneo <br> **4.** El usuario debe poder buscar y seleccionar el torneo en el que desea inscribirse desde una lista de torneos disponibles <br> **5.** El usuario debe poder ver un resumen de los torneos en los que está inscrito |
 | Mockup | ![image](https://github.com/jngm8/torneos-front/assets/68575075/f092626a-7f3b-4fc2-815d-d6f45b479f62)|
-
-### HU 7
-
-| Elemento | Descripción |
-|----------|-------------|
-| Crear Fixture | Como organizador, quiero diseñar un fixture personalizado para tener organizado los partidos del torneo |
-| Criterios de Aceptación| - Dado un administrador que desea organizar los encuentros del torneo cuando los equipos estén inscritos <br>  y pueda seleccionarlos para armar los encuentros entonces podrá publicar los horarios y enfrentamientos <br>  a los usuarios deportistas<br>- **Específico:** Permitir a los organizadores crear un calendario detallado de partidos para el torneo.<br>- **Medible:** Los organizadores deben poder establecer fechas, horas y ubicaciones para cada partido.<br>- **Alcanzable:** La plataforma debe proporcionar herramientas que faciliten la creación y gestión del fixture.<br>- **Relevante:** Un fixture bien organizado mejora la experiencia tanto de organizadores como de participantes.<br>- **Temporal:** El fixture debe estar listo antes de que comience el torneo. |
-| Mockup | ![image](https://github.com/jngm8/torneos-front/assets/68575075/1f43448a-1270-4f41-b8f2-c2abf5730046)|
-
-### HU 8
-
-| Elemento | Descripción |
-|----------|-------------|
-| Ver resultados | Como usuario deportista, quiero acceder a ver los resultados de mi equipo y de los rivales para estar informado y al tanto del torneo donde compito |
-| Criterios de Aceptación| - Dado un usuario deportista que quiere ver los resultados del torneo cuando ingreso al detalle del mismo <br> entonces vere el desempeño tanto de mi equipo como de mis rivales <br>- **Específico:** Permitir a los usuarios ver los resultados de los partidos en los que participan sus equipos.<br>- **Medible:** Los usuarios deben poder acceder a los resultados actualizados en tiempo real.<br>- **Alcanzable:** La plataforma debe mostrar los resultados de manera clara y accesible.<br>- **Relevante:** Acceder a los resultados ayuda a los usuarios a seguir el progreso de sus equipos y rivales.<br>- **Temporal:** Los resultados deben estar disponibles tan pronto como finalicen los partidos. |
-| Mockup | ![image](https://github.com/jngm8/torneos-front/assets/68575075/d4d927d0-4d0a-4be0-bbbf-a3b565f24914)|
