@@ -44,7 +44,7 @@
 |----------|-------------|
 | Ver detalle del torneo | Como usuario deportista, quiero ver el detalle de los torneos para ver las especificaciones y analizar mis preferencias competitivas|
 | Criterios de Aceptación| **1.** Al acceder a la plataforma como usuario deportista, debe haber una opción claramente identificable para ver los detalles de un torneo específico <br> **2.** Al seleccionar un torneo específico, el usuario debe poder ver toda la información detallada relacionada con ese torneo. <br> **3.** La información detallada del torneo debe incluir aspectos como el nombre del torneo, la fecha de inicio y finalización, la ubicación exacta (si aplica), el formato de juego (individual, por equipos, etc.), y cualquier regla o requisito específico del torneo <br> **4.** Debe haber una sección de participantes confirmados o equipos inscritos, donde el usuario pueda ver quiénes ya están registrados para participar en el torneo <br> **5.** Se debe proporcionar información sobre los premios o reconocimientos que se ofrecen en el torneo, incluyendo premios en efectivo, trofeos, medallas, etc |
-| Mockup| |
+| Mockup| ![image](https://github.com/jngm8/torneos-front/assets/68575075/16b28907-5cd0-440a-b5a9-adaf93184b0b)|
 ### HU 6
 
 | Elemento | Descripción |
