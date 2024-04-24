@@ -20,6 +20,14 @@
 
 - [Semana 12](https://github.com/jngm8/torneos-front/wiki/Semana-12)
 
+- [Semana 13](https://github.com/jngm8/torneos-front/wiki/Semana-13)
+
+- [Semana 14](https://github.com/jngm8/torneos-front/wiki/Semana-14)
+
+- [Semana 15](https://github.com/jngm8/torneos-front/wiki/Semana-15)
+
+- [Semana 16](https://github.com/jngm8/torneos-front/wiki/Semana-16)
+
 ### Extra deliverables 
 
 [Links to help define idea and business](https://github.com/jngm8/torneos-front/wiki/Business-and-Entrepeneurship)
