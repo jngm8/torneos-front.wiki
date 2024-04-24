@@ -1,0 +1,1 @@
+Realización componentes de la aplicación 
