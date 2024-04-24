@@ -14,6 +14,12 @@
 
 - [Semana 5](https://github.com/jngm8/torneos-front/wiki/Semana-05)
 
+- [Semana 6](https://github.com/jngm8/torneos-front/wiki/Semana-6)
+
+- [Semana 7](https://github.com/jngm8/torneos-front/wiki/Semana-7)
+
+- [Semana 8](https://github.com/jngm8/torneos-front/wiki/Semana-8)
+
 ### Back
 
 - [Semana 11](https://github.com/jngm8/torneos-front/wiki/Semana-11)
