@@ -1,0 +1,1 @@
+Internacionalización y PWA. Parcial 1
