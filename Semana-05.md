@@ -1,111 +1,53 @@
-- Accesibilidad para algunas HU. Tomar como ejemplo en sus proyectos
+- Ejemplo table de accesibilidad para la HU 4 - Ver torneos disponibles
 
 **HU 1**
 
 |     Criterio          |     Categoría                                |     Guía                                              |     Observación                  |
 |-----------------------|----------------------------------------------|-------------------------------------------------------|----------------------------------|
-|     1. Perceptible    |     1.1 Alternativas textuales               |     1.1.1 Contenido no textual                        | Cumple                     |
-|                       |     1.2 Medios basados en el tiempo          |     1.2.1 Contenido en audio y video (pregrabado)     | No aplica                        |
-|                       |                                              |     1.2.2 Subtítulos                                  | No aplica                        |
-|                       |                                              |     1.2.3 Descripción de audio o medio alternativo    | No aplica                        |
-|                       |                                              |     1.2.4 Subtítulos en vivo                          | No aplica                        |
-|                       |                                              |     1.2.5 Descripción del audio                       | No aplica                        |
-|                       |     1.3 Adaptable                            |     1.3.1 Información y relaciones                    | Se cumple                        |
-|                       |                                              |     1.3.2 Secuencia con significado                   |         Se cumple                |
-|                       |                                              |     1.3.3 Características sensoriales                 |         Se cumple                |
-|                       |                                              |     1.3.4 Orientación                                 |         Verificable en ejecución |
-|                       |                                              |     1.3.5 Identificar el propósito de la entrada      |         Se cumple                |
-|                       |     1.4 Distinguible                         |     1.4.1 Uso de color                                |         Se cumple                |
-|                       |                                              |     1.4.2 Control de audio                            |         No aplica                |
-|                       |                                              |     1.4.3 Contraste mínimo                            |         Se cumple                |
-|                       |                                              |     1.4.4 Ajuste del tamaño del texto                 |         Verificable en ejecución |
-|                       |                                              |     1.4.5 Imágenes de texto                           |         Se cumple                |
-|                       |                                              |     1.4.10 Scrolling                                  |         Se cumple                |
-|                       |                                              |     1.4.11 Contraste para no texto                    |         Se cumple                |
-|                       |                                              |     1.4.12 Espaciado del texto                        |         Se cumple                |
-|                       |                                              |     1.4.13 Contenido en “Hover” o en foco             |         Se cumple                |
-|     2. Operable       |     2.1 Teclado accesible                    |     2.1.1 Teclado                                     |         Se cumple                |
-|                       |                                              |     2.1.2 Sin trampas de teclado                      |         Se cumple                |
-|                       |                                              |     2.1.4 Atajos de teclado                           |         Verificable en ejecución |
-|                       |     2.2 Tiempo suficiente                    |     2.2.1 Tiempo ajustable                            |         Se cumple                |
-|                       |                                              |     2.2.2 Pausar, parar, ocultar                      |         Se cummple               |
-|                       |     2.3 Convulsiones y reacciones físicas    |     2.3.1 Tres parpadeos o menos                      |         Se cumple                |
-|                       |     2.4 Navegable                            |     2.3.1 Tres parpadeos o menos                      |         Se cumple                |
-|                       |                                              |     2.4 Navegable                                     |         Se cumple                |
-|                       |                                              |     2.4.1 Obviar bloques de contenido                 |         Se cumple                |
-|                       |                                              |     2.4.2 Títulos de páginas                          |         Se cumple                |
-|                       |                                              |     2.4.3 Orden del foco                              |         Se cumple                |
-|                       |                                              |     2.4.4 Propósito del link                          |         Se cumple                |
-|                       |                                              |     2.4.5 Múltiples vías                              |         Se cumple                |
-|                       |                                              |     2.4.6 Encabezados y etiquetas                     |         Se cumple                |
-|                       |                                              |     2.4.7 Foco visible                                |         Se cumple                |
-|                       |     2.5 Modalidades de entrada               |     2.5.1 Gestos del puntero                          |         Se cumple                |
-|                       |                                              |     2.5.2 Cancelación del puntero                     |         Se cumple                |
-|                       |                                              |     2.5.3 Etiquetas en el nombre                      |         Se cumple                |
-|                       |                                              |     2.5.4 Actuación con movimiento                    |         Se cumple                |
-|     3. Entendible     |     3.1 Leible                               |     3.1.1 Idioma de la página                         |         Se cumple                |
-|                       |                                              |     3.1.2 Idioma de las partes                        |         Se cumple                |
-|                       |     3.2 Predecible                           |     3.2.1 Al recibir el foco                          |         Se cumple                |
+|     1. Perceptible    |     1.1 Alternativas textuales               |     1.1.1 Contenido no textual                        | **Cumple** - Proporciona alternativas no textuales como imágenes en cada torneo            |
+|                       |     1.2 Medios basados en el tiempo          |     1.2.1 Contenido en audio y video (pregrabado)    | **No aplica** - No cuenta con contenido grabado                        |
+|                       |                                              |     1.2.2 Subtítulos                                  | **No aplica** - Al no haber videos, los subtítulos no son requeridos en ningún caso                     |
+|                       |                                              |     1.2.3 Descripción de audio o medio alternativo    | **Verificable en ejecución** - El pararse en algún componente activa la opción de audio para personas sin capacidad visual se verifica en ejecución                          |
+|                       |                                              |     1.2.4 Subtítulos en vivo                          | **No aplica** - No hay contenido visual como video                       |
+|                       |                                              |     1.2.5 Descripción del audio                       | **No aplica** - No hay videos                        |
+|                       |     1.3 Adaptable                            |     1.3.1 Información y relaciones                    | **Se cumple** - El formato es claro, se usan tácticas de diseño para facilitar la visualización y se mantiene la estructura cuando se cambia el despliegue del mismo                        |
+|                       |                                              |     1.3.2 Secuencia con significado                   | **Se cumple** - El orden de los elementos es claro y no cambia el significado                 |
+|                       |                                              |     1.3.3 Características sensoriales                 | **Verificable en ejecución** - Usar técnicas para ayuda a persona con baja o nula visibilidad se ver en ejecución                |
+|                       |                                              |     1.3.4 Orientación                                 | **Verificable en ejecución** -  El cambio de orientación se observa en ejecución |
+|                       |                                              |     1.3.5 Identificar el propósito de la entrada      | **No aplica** - No hay formularios para llenar en esta HU|
+|                       |     1.4 Distinguible                         |     1.4.1 Uso de color                                | **Se cumple** - Además de los colores, también la forma de los botones ayuda a diferenciar elementos y ayuda a personas daltónicas                |
+|                       |                                              |     1.4.2 Control de audio                            | **Verificable en ejecución** - Si un audio se activa, debe haber la opción de poder detener el sonido si este dura más de 3 segundos                |
+|                       |                                              |     1.4.3 Contraste mínimo                            | **No aplica** - Los elementos no cumplen la proporción exacta 4.5:1                 |
+|                       |                                              |     1.4.4 Ajuste del tamaño del texto                 | **Verificable en ejecución** - El ajuste del tamaño del texto se puede verificar en ejecución |
+|                       |                                              |     1.4.5 Imágenes de texto                           | **Verificable en ejecución** - El usuario puede personalizar como se ve el texto de una imagen se verifica en ejecución en este caso                |
+|                       |                                              |     1.4.10 Scrolling                                  |**Verificable en ejecución** - Cunaod exista un scroll de la pantalla, debe poderse seguir viendo los torneos sin cambiar la estructura y orden                |
+|                       |                                              |     1.4.11 Contraste para no texto                    |**Se cumple** - Garantiza el contraste 1:3 para personas con poca capacidad de evidenciar objetos con bajo contraste                |
+|                       |                                              |     1.4.12 Espaciado del texto                        | **Cumple** - Garantiza los estándares de espaciado del texto              |
+|                       |                                              |     1.4.13 Contenido en “Hover” o en foco             | **Verificable en ejecución** - Se verifica cuando el puntero este encima de un componente en tiempo de ejecución                |
+|     2. Operable       |     2.1 Teclado accesible                    |     2.1.1 Teclado                                     | **Verificable en ejecución** - Implementar navegación por teclado se verifica en tiempo de ejecución                |
+|                       |                                              |     2.1.2 Sin trampas de teclado                      | **Verificable en ejecución** - En tiempo de ejecución se verifica que cualquier persona que usa solamente el teclado pueda navegar sin dificultad               |
+|                       |                                              |     2.1.4 Atajos de teclado                           | **Verificable en ejecución** - La implementación de atajos de teclado y clara exposición a prenderlos a apagarlos se verifica en ejecución |
+|                       |     2.2 Tiempo suficiente                    |     2.2.1 Tiempo ajustable                            | **No aplica** - No hay limite de tiempo para que un usuario revise los torneos disponibles                |
+|                       |                                              |     2.2.2 Pausar, parar, ocultar                      |  **Verificable en ejecución** - Ayudar a usuarios a no distraerse (sobre todo las personas con problemas de concentración) con elementos que se muevan, animaciones etc.               |
+|                       |     2.3 Convulsiones y reacciones físicas    |     2.3.1 Tres parpadeos o menos                      | **Verificable en ejecución** - La página no tiene cambios repentinos en periodos de 3 segundos se verifica en ejecución                |
+|                       |                                              |     2.4 Navegable                                     | **Se cumple** - La estructura y vista de la visualización de torneos es fácilmente navegable                |
+|                       |                                              |     2.4.1 Obviar bloques de contenido                 | **Verificable en ejecución** - Usuarios que navegan en teclado se les debe facilitar el saltar bloques que no son relevantes y esto de verifica en tiempo de ejecución                |
+|                       |                                              |     2.4.2 Títulos de páginas                          | **No cumple** - No se especifica en donde está parado el usuario mediante un título                |
+|                       |                                              |     2.4.3 Orden del foco                              | ** Se cumple** - EL orden y el foco en componentes relevantes es adecuado y da a entender al usuario una jerarquía               |
+|                       |                                              |     2.4.4 Propósito del link                          | **Se cumple** - El botón de inscribir es claro y da a entender el propósito del mismo                |
+|                       |                                              |     2.4.5 Múltiples vías                              | **Verificable en ejecución** - Llegar a la visualización de torneos disponibles se verifica en tiempo de ejecución                 |
+|                       |                                              |     2.4.6 Encabezados y etiquetas                     | **Se cumple** - Las cartas de cada torneo son claras, y la información de cada uno se presenta ordenadamente                |
+|                       |                                              |     2.4.7 Foco visible                                | **Verificable en ejecución** - Ver el foco de donde está parado el usuario se verifica en tiempo de ejecución                |
+|                       |     2.5 Modalidades de entrada               |     2.5.1 Gestos del puntero                          | **Verificable en ejecución** - El usar solo un click o un solo gesto para una acción se verifica en tiempo de ejecución               |
+|                       |                                              |     2.5.2 Cancelación del puntero                     | **Verificable en ejecución** - Asegurar que la cancelación de una acción sea clara se verifica en tiempo de ejecución                |
+|                       |                                              |     2.5.3 Etiquetas en el nombre                      | **No cumple** - NO hay una etiqueta que indique el significado del nombre, por ejemplo, la fecha o ubicación (No obstante, hay iconos)             |
+|                       |                                              |     2.5.4 Actuación con movimiento                    | **Verificable en ejecución** - Navegar por la página a través de movimiento se verifica en tiempo de ejecución             |
+|     3. Entendible     |     3.1 Leible                               |     3.1.1 Idioma de la página                         | **Verificable en ejecución** - Se puede manipular cuando el usuario este en tiempo de ejecución del mismo               |
+|                       |                                              |     3.1.2 Idioma de las partes                        |  **Verificable en ejecución** - Se puede manipular cuando la página este en tiempo de ejecución                     |
+|                       |     3.2 Predecible                           |     3.2.1 Al recibir el foco                          |  **Verificable en ejecución** - Cuando por ejemplo el usuario se pare sobre el botón de inscribirse, que este no haga algún comportamiento automáticamente se verifica en tiempo de ejecución                     |
 |                       |                                              |     3.2.2 Al recibir una entrada                      |         Se cumple                |
 |                       |                                              |     3.2.3 Navegación consistente                      |         Se cumple                |
 |                       |                                              |     3.2.4 Identificación consistente                  |         Verificable en ejecución |
-|                       |     3.3 Asistencia de entrada                |     3.3.1 Identificación del error                    |         No aplica                |
-|                       |                                              |     3.3.2 Etiquetas o instrucciones                   |         Se cumple                |
-|                       |                                              |     3.3.3 Sugerencia de errores                       |         No aplica                |
-|                       |                                              |     3.3.4 Prevención de errores                       |         No aplica                |
-|     4. Robusto        |     4.1 Compatible                           |     4.1.1 Parsing                                     |         Verificable en ejecución |
-|                       |                                              |     4.1.2 Nombre, rol, valor                          |         Verificable en ejecución |
-|                       |                                              |     4.1.3 Mensajes de estado                          |         Verificable en ejecución |
-
-**HU4**
-
-|     Criterio          |     Categoría                                |     Guía                                              |     Observación                  |
-|-----------------------|----------------------------------------------|-------------------------------------------------------|----------------------------------|
-|     1. Perceptible    |     1.1 Alternativas textuales               |     1.1.1 Contenido no textual                        | Cumple                     |
-|                       |     1.2 Medios basados en el tiempo          |     1.2.1 Contenido en audio y video (pregrabado)     | No aplica                        |
-|                       |                                              |     1.2.2 Subtítulos                                  | No aplica                        |
-|                       |                                              |     1.2.3 Descripción de audio o medio alternativo    | No aplica                        |
-|                       |                                              |     1.2.4 Subtítulos en vivo                          | No aplica                        |
-|                       |                                              |     1.2.5 Descripción del audio                       | No aplica                        |
-|                       |     1.3 Adaptable                            |     1.3.1 Información y relaciones                    | Se cumple                        |
-|                       |                                              |     1.3.2 Secuencia con significado                   |         Se cumple                |
-|                       |                                              |     1.3.3 Características sensoriales                 |         Se cumple                |
-|                       |                                              |     1.3.4 Orientación                                 |         Verificable en ejecución |
-|                       |                                              |     1.3.5 Identificar el propósito de la entrada      |         Se cumple                |
-|                       |     1.4 Distinguible                         |     1.4.1 Uso de color                                |         Se cumple                |
-|                       |                                              |     1.4.2 Control de audio                            |         No aplica                |
-|                       |                                              |     1.4.3 Contraste mínimo                            |         Se cumple                |
-|                       |                                              |     1.4.4 Ajuste del tamaño del texto                 |         Verificable en ejecución |
-|                       |                                              |     1.4.5 Imágenes de texto                           |         Se cumple                |
-|                       |                                              |     1.4.10 Scrolling                                  |         Verificable en ejecución                |
-|                       |                                              |     1.4.11 Contraste para no texto                    |         Se cumple                |
-|                       |                                              |     1.4.12 Espaciado del texto                        |         Se cumple                |
-|                       |                                              |     1.4.13 Contenido en “Hover” o en foco             |         Se cumple                |
-|     2. Operable       |     2.1 Teclado accesible                    |     2.1.1 Teclado                                     |         Se cumple                |
-|                       |                                              |     2.1.2 Sin trampas de teclado                      |         Verificable ene ejcución                |
-|                       |                                              |     2.1.4 Atajos de teclado                           |     No se cumple                 |
-|                       |     2.2 Tiempo suficiente                    |     2.2.1 Tiempo ajustable                            |         Se cumple                |
-|                       |                                              |     2.2.2 Pausar, parar, ocultar                      |         Se cummple               |
-|                       |     2.3 Convulsiones y reacciones físicas    |     2.3.1 Tres parpadeos o menos                      |         Se cumple                |
-|                       |     2.4 Navegable                            |     2.3.1 Tres parpadeos o menos                      |         Se cumple                |
-|                       |                                              |     2.4 Navegable                                     |         Se cumple                |
-|                       |                                              |     2.4.1 Obviar bloques de contenido                 |         Se cumple                |
-|                       |                                              |     2.4.2 Títulos de páginas                          |         Se cumple                |
-|                       |                                              |     2.4.3 Orden del foco                              |         Se cumple                |
-|                       |                                              |     2.4.4 Propósito del link                          |         Se cumple                |
-|                       |                                              |     2.4.5 Múltiples vías                              |         Se cumple                |
-|                       |                                              |     2.4.6 Encabezados y etiquetas                     |         Se cumple                |
-|                       |                                              |     2.4.7 Foco visible                                |         Se cumple                |
-|                       |     2.5 Modalidades de entrada               |     2.5.1 Gestos del puntero                          |         Se cumple                |
-|                       |                                              |     2.5.2 Cancelación del puntero                     |         Se cumple                |
-|                       |                                              |     2.5.3 Etiquetas en el nombre                      |         Se cumple                |
-|                       |                                              |     2.5.4 Actuación con movimiento                    |         Se cumple                |
-|     3. Entendible     |     3.1 Leible                               |     3.1.1 Idioma de la página                         |    No se cumple                  |
-|                       |                                              |     3.1.2 Idioma de las partes                        |         Se cumple                |
-|                       |     3.2 Predecible                           |     3.2.1 Al recibir el foco                          |         Se cumple                |
-|                       |                                              |     3.2.2 Al recibir una entrada                      |         Se cumple                |
-|                       |                                              |     3.2.3 Navegación consistente                      |         Se cumple                |
-|                       |                                              |     3.2.4 Identificación consistente                  |     Se cumple                    |
 |                       |     3.3 Asistencia de entrada                |     3.3.1 Identificación del error                    |         No aplica                |
 |                       |                                              |     3.3.2 Etiquetas o instrucciones                   |         Se cumple                |
 |                       |                                              |     3.3.3 Sugerencia de errores                       |         No aplica                |
