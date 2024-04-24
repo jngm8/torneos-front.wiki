@@ -1,6 +1,6 @@
-- Ejemplo table de accesibilidad para la HU 4 - Ver torneos disponibles
+## Ejemplo table de accesibilidad para la HU 4 - Ver torneos disponibles
 
-**HU 1**
+### ***HU 4***
 
 |     Criterio          |     Categoría                                |     Guía                                              |     Observación                  |
 |-----------------------|----------------------------------------------|-------------------------------------------------------|----------------------------------|
@@ -45,13 +45,13 @@
 |     3. Entendible     |     3.1 Leible                               |     3.1.1 Idioma de la página                         | **Verificable en ejecución** - Se puede manipular cuando el usuario este en tiempo de ejecución del mismo               |
 |                       |                                              |     3.1.2 Idioma de las partes                        |  **Verificable en ejecución** - Se puede manipular cuando la página este en tiempo de ejecución                     |
 |                       |     3.2 Predecible                           |     3.2.1 Al recibir el foco                          |  **Verificable en ejecución** - Cuando por ejemplo el usuario se pare sobre el botón de inscribirse, que este no haga algún comportamiento automáticamente se verifica en tiempo de ejecución                     |
-|                       |                                              |     3.2.2 Al recibir una entrada                      |         Se cumple                |
-|                       |                                              |     3.2.3 Navegación consistente                      |         Se cumple                |
-|                       |                                              |     3.2.4 Identificación consistente                  |         Verificable en ejecución |
-|                       |     3.3 Asistencia de entrada                |     3.3.1 Identificación del error                    |         No aplica                |
-|                       |                                              |     3.3.2 Etiquetas o instrucciones                   |         Se cumple                |
-|                       |                                              |     3.3.3 Sugerencia de errores                       |         No aplica                |
-|                       |                                              |     3.3.4 Prevención de errores                       |         No aplica                |
+|                       |                                              |     3.2.2 Al recibir una entrada                      |  **Verificable en ejecución**  - El recibir un dato o realizar una acción no genera cambios a menos que el usuario haya sido informado                  |
+|                       |                                              |     3.2.3 Navegación consistente                      |  **Verificable en ejecución** - El uso de patrones de varias páginas web para ayuda a personas con discapacidades se verifica en ejecución                   |
+|                       |                                              |     3.2.4 Identificación consistente                  | **Verificable en ejecución** - Componentes que tienen la misma funcionalidad y se deben comportar igual se verifica en ejecución |
+|                       |     3.3 Asistencia de entrada                |     3.3.1 Identificación del error                    | **No aplica** - No hay campos de texto por llenar en la visualización de torneos disponibles               |
+|                       |                                              |     3.3.2 Etiquetas o instrucciones                   | **No aplica** - No hay campos de texto por llenar en la visualización de torneos disponibles                |
+|                       |                                              |     3.3.3 Sugerencia de errores                       | **No aplica** - No hay campos de texto por llenar en la visualización de torneos disponibles                 |
+|                       |                                              |     3.3.4 Prevención de errores                       | **No aplica** - No hay campos de texto por llenar  y para subir a algún backend en la visualización de torneos              |
 |     4. Robusto        |     4.1 Compatible                           |     4.1.1 Parsing                                     |         Verificable en ejecución |
 |                       |                                              |     4.1.2 Nombre, rol, valor                          |         Verificable en ejecución |
 |                       |                                              |     4.1.3 Mensajes de estado                          |         Verificable en ejecución |
