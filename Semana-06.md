@@ -1,1 +1,1 @@
-Realización componentes de la aplicación 
+Realización componentes de la aplicación en React 
