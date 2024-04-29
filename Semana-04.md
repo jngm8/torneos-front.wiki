@@ -51,4 +51,4 @@
 |----------|-------------|
 | Inscribirse a torneo | Como usuario deportista, quiero inscribirme a torneos para participar y competir con otros deportistas |
 | Criterios de Aceptación| **1.** Para cada torneo listado, debe haber un botón o enlace claro que indique "Inscribirse" o una acción similar <br> **2.** Después de hacer clic en el botón de inscripción, el usuario debe ser dirigido a una página o formulario donde pueda completar su registro para el torneo <br> **3.** Al acceder a la plataforma como usuario deportista, debe haber una opción claramente identificable para inscribirse en un torneo <br> **4.** El usuario debe poder buscar y seleccionar el torneo en el que desea inscribirse desde una lista de torneos disponibles <br> **5.** El usuario debe poder ver un resumen de los torneos en los que está inscrito |
-| Mockup | |
+| Mockup | ![image](https://github.com/jngm8/torneos-front/assets/68575075/a82d4547-b43c-4894-a0d0-11f1e32584aa)|
