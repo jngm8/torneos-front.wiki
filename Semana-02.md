@@ -8,8 +8,7 @@
 | 4 | Ver torneos disponibles | El usuario deportista puede ver todos los torneos disponibles con sus especificaciones | Jairo Gómez | Compañero 2 |
 | 5 | Ver detalle del torneo | El usuario deportista tiene la opción de ver el detalle de los torneos a los que se quiere inscribir | Jairo Gómez | Compañero 3 |
 | 6 | Inscribirse a torneo | El usuario deportista se inscribe al torneo llenando los datos requeridos | Jairo Gómez | Compañero 3 |
-| 7 | Ver torneos creados | El administrador observa todos los torneos que ha creado | Jairo Gómez | Compañero 4 |
-| 8 | El usuario ve sus torneos | El usuario deportista puede ver los torneos donde está inscrito| Jairo Gómez | Compañero 4 |
+
 
 ## Detalle de Historias De Usuario
 
