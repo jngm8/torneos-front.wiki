@@ -45,6 +45,7 @@
 | Ver detalle del torneo | Como usuario deportista, quiero ver el detalle de los torneos para ver las especificaciones y analizar mis preferencias competitivas|
 | Criterios de Aceptación| **1.** Al acceder a la plataforma como usuario deportista, debe haber una opción claramente identificable para ver los detalles de un torneo específico <br> **2.** Al seleccionar un torneo específico, el usuario debe poder ver toda la información detallada relacionada con ese torneo. <br> **3.** La información detallada del torneo debe incluir aspectos como el nombre del torneo, la fecha de inicio y finalización, la ubicación exacta (si aplica), el formato de juego (individual, por equipos, etc.), y cualquier regla o requisito específico del torneo <br> **4.** Debe haber una sección de participantes confirmados o equipos inscritos, donde el usuario pueda ver quiénes ya están registrados para participar en el torneo <br> **5.** Se debe proporcionar información sobre los premios o reconocimientos que se ofrecen en el torneo, incluyendo premios en efectivo, trofeos, medallas, etc |
 | Mockup| ![image](https://github.com/jngm8/torneos-front/assets/68575075/16b28907-5cd0-440a-b5a9-adaf93184b0b)|
+
 ### HU 6
 
 | Elemento | Descripción |
@@ -52,3 +53,11 @@
 | Inscribirse a torneo | Como usuario deportista, quiero inscribirme a torneos para participar y competir con otros deportistas |
 | Criterios de Aceptación| **1.** Para cada torneo listado, debe haber un botón o enlace claro que indique "Inscribirse" o una acción similar <br> **2.** Después de hacer clic en el botón de inscripción, el usuario debe ser dirigido a una página o formulario donde pueda completar su registro para el torneo <br> **3.** Al acceder a la plataforma como usuario deportista, debe haber una opción claramente identificable para inscribirse en un torneo <br> **4.** El usuario debe poder buscar y seleccionar el torneo en el que desea inscribirse desde una lista de torneos disponibles <br> **5.** El usuario debe poder ver un resumen de los torneos en los que está inscrito |
 | Mockup | ![image](https://github.com/jngm8/torneos-front/assets/68575075/a82d4547-b43c-4894-a0d0-11f1e32584aa)|
+
+### HU 7
+
+| Elemento | Descripción |
+|----------|-------------|
+| Inscribirse a torneo | Como usuario deportista, quiero inscribirme a torneos para participar y competir con otros deportistas |
+| Criterios de Aceptación| **1.** Para cada torneo listado, debe haber un botón o enlace claro que indique "Inscribirse" o una acción similar <br> **2.** Después de hacer clic en el botón de inscripción, el usuario debe ser dirigido a una página o formulario donde pueda completar su registro para el torneo <br> **3.** Al acceder a la plataforma como usuario deportista, debe haber una opción claramente identificable para inscribirse en un torneo <br> **4.** El usuario debe poder buscar y seleccionar el torneo en el que desea inscribirse desde una lista de torneos disponibles <br> **5.** El usuario debe poder ver un resumen de los torneos en los que está inscrito |
+| Mockup | ![image](https://github.com/jngm8/torneos-front/assets/68575075/2cb66bf4-862a-435b-8425-f379cd78f3b0)|
