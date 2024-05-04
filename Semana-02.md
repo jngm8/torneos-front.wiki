@@ -8,6 +8,8 @@
 | 4 | Ver torneos disponibles | El usuario deportista puede ver todos los torneos disponibles con sus especificaciones | Jairo Gómez | Compañero 2 |
 | 5 | Ver detalle del torneo | El usuario deportista tiene la opción de ver el detalle de los torneos a los que se quiere inscribir | Jairo Gómez | Compañero 3 |
 | 6 | Inscribirse a torneo | El usuario deportista se inscribe al torneo llenando los datos requeridos | Jairo Gómez | Compañero 3 |
+| 7 | Eliminar torneo | El administrador podrá eliminar torneos cuando este lo necesite | Jairo Gómez | Compañero 4 |
+
 
 
 ## Detalle de Historias De Usuario
@@ -53,3 +55,10 @@
 |----------|-------------|
 | Inscribirse a torneo | Como usuario deportista, quiero inscribirme a torneos para participar y competir con otros deportistas |
 | Criterios de Aceptación| **1.** Para cada torneo listado, debe haber un botón o enlace claro que indique "Inscribirse" o una acción similar <br> **2.** Después de hacer clic en el botón de inscripción, el usuario debe ser dirigido a una página o formulario donde pueda completar su registro para el torneo <br> **3.** Al acceder a la plataforma como usuario deportista, debe haber una opción claramente identificable para inscribirse en un torneo <br> **4.** El usuario debe poder buscar y seleccionar el torneo en el que desea inscribirse desde una lista de torneos disponibles <br> **5.** El usuario debe poder ver un resumen de los torneos en los que está inscrito  |
+
+### HU 7
+
+| Elemento | Descripción |
+|----------|-------------|
+| Inscribirse a torneo | Como administrador del sistema, quiero tener la capacidad de eliminar un torneo existente, para mantener actualizada la lista de torneos disponibles y remover aquellos que ya no son relevantes. |
+| Criterios de Aceptación| **1.** Se puede acceder a la lista de torneos existentes <br> **2.** Cada torneo en la lista debe tener la opción de eliminar <br> **3.** Al seleccionar la opción de eliminar para un torneo específico, se debe mostrar haber eliminado el torneo de la lista de torneos <br> **4.** La opción de eliminar un torneo solo está disponible para los administradores autenticados en el sistema. <br> **5.** La lista de torneos y la opción de eliminar se muestran de forma adecuada en la interfaz de usuario  |
