@@ -63,3 +63,15 @@
 | Estimable       | **Sí** - El equipo puede estimar la duración y esfuerzo pues es una HU sencilla y con un alcance pequeño   |
 | Pequeña         | **Sí** - La implementación de la funcionalidad de inscripción a torneos es pequeña pues los datos a llenar en su mayoría ya están dados en otras HU como el usuario   |
 | Testeable       | **Sí** - Se pueden definir criterios claros para probar si la funcionalidad de inscripción a torneos funciona correctamente |
+
+## Revisión HU7 - Eliminar Torneo por parte de un Administrador
+
+| Criterio        | Revisión                                                                                                             |
+|-----------------|----------------------------------------------------------------------------------------------------------------------|
+| Independiente   | **NO** - La historia no puede ser implementada y entregada de forma independiente. La eliminación de un torneo depende de otras funcionalidades como la creación de un torneo o el despliegue de la lista de torneos.                                      |
+| Negociable      | **Sí** - Los detalles exactos de cómo se implementa la funcionalidad pueden ser negociados entre el equipo y el cliente, especialmente en lo relacionado con la interfaz de usuario y eliminación. |
+| Valiosa         | **Sí** - Agrega valor al permitir que los administradores mantengan actualizada la lista de torneos y eliminen aquellos que ya no son relevantes, mejorando la gestión del sistema.      |
+| Estimable       | **Sí** - El equipo puede estimar la duración y el esfuerzo necesario para implementar la funcionalidad de eliminación de torneos, ya que es una tarea bien definida y de alcance limitado.   |
+| Pequeña         | **Sí** - La implementación de la funcionalidad de eliminación de torneos es pequeña en términos de su alcance y complejidad, ya que implica simplemente la eliminación de un registro existente en la base de datos.   |
+| Testeable       | **Sí** - Se pueden definir criterios claros para probar si la funcionalidad de eliminación de torneos funciona correctamente, como verificar que el torneo se elimine de la base de datos y que la lista de torneos se actualice correctamente en la interfaz de usuario. |
+
