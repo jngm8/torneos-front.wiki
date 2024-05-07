@@ -64,6 +64,7 @@
 | Inscribirse a torneo | Como administrador del sistema, quiero tener la capacidad de eliminar un torneo existente, para mantener actualizada la lista de torneos disponibles y remover aquellos que ya no son relevantes. |
 | Criterios de Aceptación| **1.** Se puede acceder a la lista de torneos existentes <br> **2.** Cada torneo en la lista debe tener la opción de eliminar <br> **3.** Al seleccionar la opción de eliminar para un torneo específico, se debe mostrar haber eliminado el torneo de la lista de torneos <br> **4.** La opción de eliminar un torneo solo está disponible para los administradores autenticados en el sistema. <br> **5.** La lista de torneos y la opción de eliminar se muestran de forma adecuada en la interfaz de usuario  |
 
+### HU 8
 
 | Elemento                | Descripción                                                                                                                   |
 |-------------------------|-------------------------------------------------------------------------------------------------------------------------------|
