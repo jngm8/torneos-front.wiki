@@ -9,6 +9,7 @@
 | 5 | Ver detalle del torneo | El usuario deportista tiene la opción de ver el detalle de los torneos a los que se quiere inscribir | Jairo Gómez | Compañero 3 |
 | 6 | Inscribirse a torneo | El usuario deportista se inscribe al torneo llenando los datos requeridos | Jairo Gómez | Compañero 3 |
 | 7 | Eliminar torneo | El administrador podrá eliminar torneos cuando este lo necesite | Jairo Gómez | Compañero 4 |
+| 7 | Editar torneo | El administrador podrá editar torneos de la lista disponible de torneos activos | Jairo Gómez | Compañero 4 |
 
 
 
@@ -62,3 +63,10 @@
 |----------|-------------|
 | Inscribirse a torneo | Como administrador del sistema, quiero tener la capacidad de eliminar un torneo existente, para mantener actualizada la lista de torneos disponibles y remover aquellos que ya no son relevantes. |
 | Criterios de Aceptación| **1.** Se puede acceder a la lista de torneos existentes <br> **2.** Cada torneo en la lista debe tener la opción de eliminar <br> **3.** Al seleccionar la opción de eliminar para un torneo específico, se debe mostrar haber eliminado el torneo de la lista de torneos <br> **4.** La opción de eliminar un torneo solo está disponible para los administradores autenticados en el sistema. <br> **5.** La lista de torneos y la opción de eliminar se muestran de forma adecuada en la interfaz de usuario  |
+
+
+| Elemento                | Descripción                                                                                                                   |
+|-------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| Editar torneo existente | Como administrador del sistema, quiero tener la capacidad de editar un torneo existente, para mantener actualizada la lista de torneos disponibles. |
+| Criterios de Aceptación | **1.** Se puede acceder a la lista de torneos existentes. <br> **2.** Cada torneo en la lista debe tener la opción de editar. <br> **3.** Al seleccionar la opción de editar para un torneo específico, se debe abrir un formulario con los detalles del torneo para su edición. <br> **4.** Los cambios realizados en la edición de un torneo deben reflejarse correctamente en la lista de torneos. <br> **5.** La opción de editar un torneo solo está disponible para los administradores autenticados en el sistema. |
+
