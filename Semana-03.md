@@ -75,3 +75,15 @@
 | Pequeña         | **Sí** - La implementación de la funcionalidad de eliminación de torneos es pequeña en términos de su alcance y complejidad, ya que implica simplemente la eliminación de un registro existente en la base de datos.   |
 | Testeable       | **Sí** - Se pueden definir criterios claros para probar si la funcionalidad de eliminación de torneos funciona correctamente, como verificar que el torneo se elimine de la base de datos y que la lista de torneos se actualice correctamente en la interfaz de usuario. |
 
+## Revisión HU8 - Editar torneo por parte de un Administrador
+
+| Criterio    | Revisión                                                                                                                                                           |
+|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Independiente| **No** - La historia de usuario depende de la funcionalidad previa de "Crear torneos" para que existan torneos que se puedan editar. Por lo tanto, no es completamente independiente.                                                     |
+| Negociable  | **Sí** - Aunque la historia depende de la existencia previa de torneos creados, los detalles específicos de cómo se implementará la edición de un torneo existente pueden ser negociados entre el equipo y el cliente. |
+| Valiosa     | **Sí** - La capacidad de editar torneos existentes sigue siendo valiosa para mantener actualizada la lista de torneos disponibles, incluso si depende de la funcionalidad previa de "Crear torneos".                              |
+| Estimable   | **Sí** - El equipo puede estimar el esfuerzo necesario para implementar la edición de un torneo existente, considerando su dependencia de la funcionalidad de "Crear torneos" y los requisitos específicos de edición.             |
+| Pequeña     | **Sí** - Aunque la historia de usuario puede ser más compleja debido a su dependencia de la creación de torneos, aún debería ser relativamente pequeña en términos de esfuerzo y complejidad para su implementación.                     |
+| Testeable   | **Sí** - Se pueden definir criterios claros para probar si la funcionalidad de editar un torneo funciona correctamente, incluyendo la modificación exitosa de los detalles del torneo y la actualización de la lista de torneos.     |
+
+
