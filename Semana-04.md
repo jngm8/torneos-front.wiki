@@ -63,8 +63,14 @@
 | Mockup | ![image](https://github.com/jngm8/torneos-front/assets/68575075/8037a247-f9a7-4607-aaef-d24f609fd1ac)|
 
 
+
 ### HU 8
 
-![image](https://github.com/jngm8/torneos-front/assets/68575075/01da576e-b7bd-4efa-a0f4-c1bbd1e12771)
+| Elemento                | Descripción                                                                                                                   |
+|-------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| Editar torneo existente | Como administrador del sistema, quiero tener la capacidad de editar un torneo existente, para mantener actualizada la lista de torneos disponibles. |
+| Criterios de Aceptación | **1.** Se puede acceder a la lista de torneos existentes. <br> **2.** Cada torneo en la lista debe tener la opción de editar. <br> **3.** Al seleccionar la opción de editar para un torneo específico, se debe abrir un formulario con los detalles del torneo para su edición. <br> **4.** Los cambios realizados en la edición de un torneo deben reflejarse correctamente en la lista de torneos. <br> **5.** La opción de editar un torneo solo está disponible para los administradores autenticados en el sistema. |
+| Mockup | ![image](https://github.com/jngm8/torneos-front/assets/68575075/01da576e-b7bd-4efa-a0f4-c1bbd1e12771)
+|
 
 
