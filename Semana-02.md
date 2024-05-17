@@ -9,7 +9,7 @@
 | 5 | Ver detalle del torneo | El usuario deportista tiene la opción de ver el detalle de los torneos a los que se quiere inscribir | Jairo Gómez | Compañero 3 |
 | 6 | Inscribirse a torneo | El usuario deportista se inscribe al torneo llenando los datos requeridos | Jairo Gómez | Compañero 3 |
 | 7 | Eliminar torneo | El administrador podrá eliminar torneos cuando este lo necesite | Jairo Gómez | Compañero 4 |
-| 7 | Editar torneo | El administrador podrá editar torneos de la lista disponible de torneos activos | Jairo Gómez | Compañero 4 |
+| 8 | Editar torneo | El administrador podrá editar torneos de la lista disponible de torneos activos | Jairo Gómez | Compañero 4 |
 
 
 
